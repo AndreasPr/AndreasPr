@@ -150,21 +150,6 @@ OpenTelemetry · Observability · Performance Engineering
 
 ---
 
-## Engineering & Leadership Experience
-
-- Designed and developed independent full-stack software products,
-  taking ownership of architecture, implementation, testing, and
-  deployment workflows.
-- Led six engineers in an IEEE EMBS student healthcare engineering project.
-- Improved ERP–CRM data processing time by 30% through Salesforce
-  integration and query optimization at Cognity.
-- Developed workflow automation supporting more than 60 customer-service
-  agents.
-- Contributed to engineering, presentation mentoring, and team recruiting
-  at iGEM Athens, a 2023 Gold Medal-winning team.
-
----
-
 ## Education
 
 ### University of Chicago
