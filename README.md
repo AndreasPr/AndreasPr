@@ -102,9 +102,12 @@ React Router, Recharts, Vercel
 
 ## Technical Expertise
 
+
 ### Programming Languages
 
 [![Languages](https://skillicons.dev/icons?i=python,ts,js,go)](https://skillicons.dev)
+
+Python · TypeScript · JavaScript · Go · SQL
 
 ### Frontend & Backend Engineering
 
@@ -207,19 +210,6 @@ Startup Analysis · Entrepreneurship · Venture Financing
 
 Explore my complete education, credentials, and technical background
 on my [personal portfolio](https://www.andreaspriftis.com/).
-
----
-
-## Engineering Philosophy
-
-I believe that good software engineering is about more than writing code.
-
-It requires thoughtful product decisions, maintainable architecture,
-reliability, clear communication, ownership, and continuous learning.
-
-I'm particularly interested in building intelligent products and
-contributing to engineering teams that value curiosity, collaboration,
-and craftsmanship.
 
 ---
 
