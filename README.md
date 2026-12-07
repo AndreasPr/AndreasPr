@@ -66,7 +66,9 @@ agents, grounded information retrieval, and evaluation-driven development.
 - Structured tool execution and source citations
 - Conversational itinerary planning and editing
 - Validation, guardrails, and bounded execution
-- Retrieval evaluation using labeled queries
+- Evaluated eight retrieval configurations across 29 labeled
+  queries, achieving a documented Recall@5 of 84% with
+  hybrid retrieval and reranking.
 - Testing and application observability
 
 **Stack:** Python, FastAPI, Next.js, TypeScript, PostgreSQL, pgvector,
@@ -75,6 +77,26 @@ Gemini, Ollama, Docker, pytest, OpenTelemetry
 [Source Code](https://github.com/AndreasPr/AI-Travel-Agent) |
 [Frontend Demo](https://ai-travel-agent-black.vercel.app/) |
 [Portfolio](https://www.andreaspriftis.com/)
+
+
+### Personal Engineering Portfolio
+
+A responsive professional portfolio showcasing my software
+engineering projects, experience, certifications, and technical writing.
+
+- Modular React and TypeScript architecture
+- Centralized, type-safe professional content
+- Lazy-loaded routes and responsive components
+- Build-time SEO and Open Graph asset generation
+- Data integrity, brand asset, and SEO validation tests
+- Automated deployment through Vercel
+
+**Stack:** React, TypeScript, Vite, Tailwind CSS, Motion,
+React Router, Recharts, Vercel
+
+[Source Code](https://github.com/AndreasPr/andreas-priftis-portfolio) |
+[Live Website](https://www.andreaspriftis.com/)
+
 
 ---
 
