@@ -208,4 +208,4 @@ distributed systems, ambitious product ideas, and engineering opportunities.
 
 - 🌐 Portfolio: [andreaspriftis.com](https://www.andreaspriftis.com/)
 - 💼 LinkedIn: [Andreas Priftis](https://www.linkedin.com/in/andreas-priftis-650779139/)
-- 📧 Email: [andreaspriftisdev@gmail.com](mailto:andreaspriftis97@gmail.com)
+- 📧 Email: [andreaspriftis97@gmail.com](mailto:andreaspriftis97@gmail.com)
