@@ -13,7 +13,7 @@ full-stack engineering, applied AI, cloud-native architecture, and product think
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-andreaspriftis.com-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://www.andreaspriftis.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Andreas_Priftis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andreas-priftis-650779139/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreaspriftisdev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreaspriftis97@gmail.com)
 
 ---
 
@@ -208,4 +208,4 @@ distributed systems, ambitious product ideas, and engineering opportunities.
 
 - 🌐 Portfolio: [andreaspriftis.com](https://www.andreaspriftis.com/)
 - 💼 LinkedIn: [Andreas Priftis](https://www.linkedin.com/in/andreas-priftis-650779139/)
-- 📧 Email: [andreaspriftisdev@gmail.com](mailto:andreaspriftisdev@gmail.com)
+- 📧 Email: [andreaspriftisdev@gmail.com](mailto:andreaspriftis97@gmail.com)
