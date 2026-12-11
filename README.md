@@ -154,6 +154,7 @@ OpenTelemetry · Observability · Performance Engineering
 
 ### University of Chicago
 
+
 **Master of Science in Computer Science**
 
 Cloud Computing · Distributed Systems · Generative AI ·
@@ -205,4 +206,4 @@ distributed systems, ambitious product ideas, and engineering opportunities.
 
 - 🌐 Portfolio: [andreaspriftis.com](https://www.andreaspriftis.com/)
 - 💼 LinkedIn: [Andreas Priftis](https://www.linkedin.com/in/andreas-priftis-650779139/)
-- 📧 Email: [andreaspriftis97@gmail.com](mailto:andreaspriftis97@gmail.com)
+- 📧 Email: [andreaspriftisdev@gmail.com](mailto:andreaspriftisdev@gmail.com)
